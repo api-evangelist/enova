@@ -66,7 +66,7 @@
 
 Enova International is a global financial technology company that provides responsible credit solutions to millions of consumers worldwide. Through its suite of digital lending platforms, Enova leverages data analytics and advanced risk modeling to offer fast, transparent financing for personal loans, credit lines, and other consumer credit products. The company emphasizes ethical lending practices, regulatory compliance, and financial inclusion, serving customers across North America, Europe, and emerging markets.
 
-**Areas:** FinTech · Lending · Consumer Credit · Financial Services · Global
+**Areas:** Fintech · Lending · Consumer Credit · Financial Services · Global
 
 ## Enova International on APIs.io
 
@@ -87,14 +87,14 @@ Authentication, trust centre, and vulnerability disclosure.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.enova.com)
-- [Pricing](https://www.enova.com/blog/pricing-product-versions-strategic-impatient-customers/)
+- [Pricing](https://www.enova.com//blog/pricing-product-versions-strategic-impatient-customers/)
 - [Blog](https://www.enova.com/blog)
 - [Terms of service](https://www.enova.com/terms-conditions)
 - [Privacy policy](https://www.enova.com/privacy-policy)
 
 ## API Evangelist rating
 
-**Kin Score 9.3** — minimal · rubric 0.30.0 · scored 2026-12-01
+**Kin Score 9.3** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
